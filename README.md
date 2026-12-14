@@ -4,7 +4,7 @@
 
 **[访问 ChanScout](https://chanscout.com/)**　·　[专题榜单](https://chanscout.com/topics/)　·　[Telegram 搜索机器人](https://t.me/chanscout_select_bot)　·　[反馈问题](https://github.com/dj05305/awesome-chinese-telegram/issues)
 
-> **134** 个资源　·　**8** 个榜单　·　每周刷新　·　最近核验 2026-12-10
+> **134** 个资源　·　**8** 个榜单　·　每周刷新　·　最近核验 2026-12-14
 
 <a id="directory"></a>
 ## 📑 资源索引
@@ -44,7 +44,7 @@
 
 | 名称 | 类型 | 规模 | 编辑点评 |
 | --- | :---: | ---: | --- |
-| [Newlea<wbr>rnerの自留地](https://chanscout.com/telegram/01M1VD448H72105D8GV2RVCCJX-NewlearnerChannel/) | 频道 | 68.9K | 中文技术圈极具代表性的老牌频道，推送克制、信息准确度高，还配备关键词检索 Bot 与配套极客交流群。 |
+| [Newlea<wbr>rnerの自留地](https://chanscout.com/telegram/01M1VD448H72105D8GV2RVCCJX-NewlearnerChannel/) | 频道 | 69K | 中文技术圈极具代表性的老牌频道，推送克制、信息准确度高，还配备关键词检索 Bot 与配套极客交流群。 |
 | [互联网从业者充电站](https://chanscout.com/telegram/01M5PKNF1H63T16VJNKJDCGM35-https1024/) | 频道 | 31.7K | 覆盖程序员、产品与设计交叉领域的精选技术文章聚合，不仅限于纯编码技巧，也有不错的工程思考。 |
 | [科技爱好者周刊](https://chanscout.com/telegram/01M2PWECY1BYJW4JVKHVTXZKQX-scitech_fans/) | 频道 | 15K | 获得阮一峰老师授权的周刊同步频道，每周五准时更新，内容横跨软件工程、硬件、科学史与精选开源工具。 |
 | [极客分享 2.0](https://chanscout.com/telegram/01M5PKM3QKZ8Y71GBHQYPP4KXX-xgeekshare/) | 频道 | 15.1K | 极客分享主站维护的 2.0 频道，专注挑选真正实用、开箱即用的开源项目、AI 工具与独立开发者作品。 |
@@ -57,7 +57,7 @@
 | [大数据杂谈](https://chanscout.com/telegram/01M5PN3C3CVBZM0291A9BC6P2A-bigdatazh/) | 群组 | 2.8K | 明确声明“不卖数据、不开车、不发广告”，专注数仓架构与分布式计算组件实战讨论的专业垂直群。 |
 | [\[CN\] Android Dev](https://chanscout.com/telegram/01M5PN38SYCJGPD4476D3M1CKM-androiddevcn/) | 群组 | 2.5K | 严格限定 Android 开发技术主题，将闲聊与相邻跨端（如 Flutter）分流到对应姊妹群，检索过往问答记录很方便。 |
 | [Arch Linux Chinese Messag<wbr>es](https://chanscout.com/telegram/01M1KS3BD6J2WKTGVCTE5ECY85-archlinuxcn/) | 频道 | 11.3K | Arch 中文社区维护的官方消息与踩坑预警频道，在执行系统升级前看一眼能避开许多破坏性更新故障。 |
-| [NodeSe<wbr>ek官方频道](https://chanscout.com/telegram/01M1K51XZQFEYJEPY8HDXHJV6M-nodeseekc/) | 频道 | 43.7K | NodeSeek 技术论坛的官方动态与精选文章推送频道，涵盖云服务测评、网络架构与自托管实践。 |
+| [NodeSe<wbr>ek官方频道](https://chanscout.com/telegram/01M1K51XZQFEYJEPY8HDXHJV6M-nodeseekc/) | 频道 | 44.1K | NodeSeek 技术论坛的官方动态与精选文章推送频道，涵盖云服务测评、网络架构与自托管实践。 |
 
 [查看完整榜单 →](https://chanscout.com/topics/programming-dev-resources/)　·　[↑ 返回索引](#directory)
 
@@ -67,17 +67,17 @@
 | 名称 | 类型 | 规模 | 编辑点评 |
 | --- | :---: | ---: | --- |
 | [在花🎗️科技圈](https://chanscout.com/telegram/01M5PKV8SBTFVPP0GG5NCFYPAM-zaihuapd/) | 频道 | 293.1K | 近 30 万订阅的大型科技与实用工具精选频道，群规治理非常严明，拒绝黑产与恶意引流，选品贴近大众数字生活。 |
-| [每日消费电子观察](https://chanscout.com/telegram/01M1K6MV4688A8EBNRGBY1AAP7-CE_Observe/) | 频道 | 78.8K | 风格鲜明的消费电子观察频道，偏重真实参数、行业供应链和硬件细节点评，很少发毫无营养的通稿。 |
-| [折腾啥](https://chanscout.com/telegram/01M1KSFAN1EC2BRDH7A0ZX7S9Y-zhetengsha/) | 频道 | 56.9K | 专注 Power Users 与自动化玩家的宝藏频道，高频推荐优质开源自托管项目、实用小脚本与合集整理。 |
+| [每日消费电子观察](https://chanscout.com/telegram/01M1K6MV4688A8EBNRGBY1AAP7-CE_Observe/) | 频道 | 79K | 风格鲜明的消费电子观察频道，偏重真实参数、行业供应链和硬件细节点评，很少发毫无营养的通稿。 |
+| [折腾啥](https://chanscout.com/telegram/01M1KSFAN1EC2BRDH7A0ZX7S9Y-zhetengsha/) | 频道 | 57.2K | 专注 Power Users 与自动化玩家的宝藏频道，高频推荐优质开源自托管项目、实用小脚本与合集整理。 |
 | [APPDO 数字生活指南](https://chanscout.com/telegram/01M1K6STAX10ECX0YKEKR6JAJ4-AppDoDo/) | 频道 | 41.1K | 主理人长期维护独立博客与频道，分享精选应用、摄影周边与实用技巧，审美在线且保持固定节奏更新。 |
 | [科技&amp;趣闻&amp;杂记](https://chanscout.com/telegram/01M1MZGH9TGBMYB4NCGAY1D90N-kejiqu/) | 频道 | 36.9K | 氛围轻松的科技杂记频道，既推实用软件也有好玩的线上小网页与科普趣闻，适合通勤翻看。 |
-| [Appinn Feed｜小众软件](https://chanscout.com/telegram/01M1VWEAKN4FTH65EG5BY0VCWQ-appinnfeed/) | 频道 | 36.5K | 知名中文软件媒体「小众软件（appinn.com）」官方消息流，每款推荐软件通常都配有清晰的使用场景说明。 |
+| [Appinn Feed｜小众软件](https://chanscout.com/telegram/01M1VWEAKN4FTH65EG5BY0VCWQ-appinnfeed/) | 频道 | 36.7K | 知名中文软件媒体「小众软件（appinn.com）」官方消息流，每款推荐软件通常都配有清晰的使用场景说明。 |
 | [APP喵 - 精选软件资源](https://chanscout.com/telegram/01M5PKM9KW906VF3RVDXCCNZH3-miaoaaaaa/) | 频道 | 20.5K | 围绕 AI、开源工具、效率网站与极客实用软件每日精选推送，并有独立归档站点方便检索历史推荐。 |
 | [TestFl<wbr>ightX](https://chanscout.com/telegram/01M5PKPYK5CN82D554RMNFGDQ7-testflightx/) | 频道 | 42.8K | 自动监测并实时推送仍可加入的 iOS/macOS TestFlight 公测链接，免去自己手动刷新各家社区的麻烦。 |
 | [Nekogr<wbr>am APKs](https://chanscout.com/telegram/01M5PKQF37RFNCJQVA3RM5H56D-nekogramapks/) | 频道 | 41.1K | 知名开源第三方 Telegram 安卓客户端 Nekogram 的官方安装包发布频道，配有多语言讨论群，比第三方搬运可靠得多。 |
 | [APTV - M3U播放器](https://chanscout.com/telegram/01M1XQJ8HAHYEFYNKY3HVRB76Y-AptvPlayer/) | 群组 | 46.7K | 主流 M3U 直播源播放器 APTV 的官方用户交流群，可直接反馈播放 Bug、查看版本说明和配置技巧。 |
 | [SenPla<wbr>yer - 视频播放器](https://chanscout.com/telegram/01M9AHPVK2DN56FQD2RFSE66WP-senplayerapp/) | 群组 | 20.3K | 支持直连 Emby、Plex、网盘及本地高清 HDR 解码的多功能播放器官方群，开发者响应度高。 |
-| [阿里云盘发布频道](https://chanscout.com/telegram/01M1V82JMT04G8A86014NNJC7D-sharealiyun/) | 频道 | 196.6K | 中文网盘分享领域历史较长的大型合集频道，管理规则明确禁止违规低俗内容。 |
+| [阿里云盘发布频道](https://chanscout.com/telegram/01M1V82JMT04G8A86014NNJC7D-sharealiyun/) | 频道 | 196.3K | 中文网盘分享领域历史较长的大型合集频道，管理规则明确禁止违规低俗内容。 |
 | [PikPak 官方交流群](https://chanscout.com/telegram/01M1XQHCEZFWBD6GNCCE5PW33B-pikpak_userservice/) | 群组 | 64.8K | PikPak 官方中文服务交流群，频道内直连官网帮助中心与官方支持入口，适合核对官方活动与解决同步异常。 |
 
 [查看完整榜单 →](https://chanscout.com/topics/software-tools-channels/)　·　[↑ 返回索引](#directory)
@@ -91,15 +91,15 @@
 | [风向旗参考快讯](https://chanscout.com/telegram/01M1K1WMWE2YPQ548QV507FH3D-xhqcankao/) | 频道 | 170.5K | 侧重互联网科技与行业动态的快讯选摘，频道规则明确谢绝留言区吵架和极端内容，整体阅读氛围相对理性。 |
 | [LoopDNS资讯播报](https://chanscout.com/telegram/01M1KR3GCJD9F5EY8235F5NYMX-DNSPODT/) | 频道 | 73.7K | 长期稳定推送国内外热点与互联网行业动向，格式简洁直给，配有关联讨论组可按需交流。 |
 | [cnBeta.COM中文业界资讯站](https://chanscout.com/telegram/01M1VXR86PWV6B097M9M31KJG8-cnbeta_com/) | 频道 | 27.5K | 老牌中文科技资讯站点精选推送频道，只推核心稿件而不是全量刷屏，适合作为科技动态底噪。 |
-| [RTHK即時新聞](https://chanscout.com/telegram/01M1MZQ9QZ9QG1V7HR7HTT5Q5Y-rthk_new_c/) | 频道 | 48.6K | 香港电台即时中文新闻推送频道，公信力强、更新节奏稳定，配套英文版与全港交通消息频道。 |
-| [zaobao.sg 早报](https://chanscout.com/telegram/01M1KXSHS89DATQFBMPKJSZVRE-zaobaosg/) | 频道 | 46.5K | 新加坡《联合早报》中文内容推送渠道，文字成熟稳健，在东南亚、中美及亚太财经政经报道上独具参考价值。 |
+| [RTHK即時新聞](https://chanscout.com/telegram/01M1MZQ9QZ9QG1V7HR7HTT5Q5Y-rthk_new_c/) | 频道 | 48.5K | 香港电台即时中文新闻推送频道，公信力强、更新节奏稳定，配套英文版与全港交通消息频道。 |
+| [zaobao.sg 早报](https://chanscout.com/telegram/01M1KXSHS89DATQFBMPKJSZVRE-zaobaosg/) | 频道 | 46.4K | 新加坡《联合早报》中文内容推送渠道，文字成熟稳健，在东南亚、中美及亚太财经政经报道上独具参考价值。 |
 | [端傳媒官方頻道 Initium Media](https://chanscout.com/telegram/01M1N1WC3BQS8JXP9MPEWMJFAN-theinitiumnews/) | 频道 | 18K | 专注原创深度新闻与专题摄影的华文媒体官方频道，适合周末静下心来阅读长篇报道而非碎片快讯。 |
 | [南洋商报 Nanyang Siang Pau](https://chanscout.com/telegram/01M2PWDYPA4XNNF9KWX24XD3R8-enanyang/) | 频道 | 16.9K | 马来西亚百年老牌中文财经与综合日报《南洋商报》的官方 Telegram 播报，信息来源正规清晰。 |
 | [一探新聞｜探索臺灣大小事](https://chanscout.com/telegram/01M8MNHY2KWJDNJ7WS4A7RGDTY-et_today/) | 频道 | 19.7K | 聚焦台湾本地大小事与热门话题的条理化新闻整理频道，也会适当补充与华语圈相关的海外热点。 |
 | [Solidot](https://chanscout.com/telegram/01M1K6P1ZXS1GW5DSV23VGNJZ9-solidot/) | 频道 | 49.5K | 国内知名极客科技新闻站 Solidot 的高频更新镜像频道，信息筛选偏硬核理性，很少出现无意义的营销软文。 |
 | [知乎日报 全文 实时推送](https://chanscout.com/telegram/01M2PWE1N8GF4QHA83BM3WCGJB-zhihuribao_rss/) | 频道 | 16.7K | 自动把每日精选长短科普文章抓取并排版进 Telegram，免去打开多个 App 的切换成本，阅读体验干净。 |
-| [看新闻 学英语 双语新闻](https://chanscout.com/telegram/01M1KSE806T8GEH7WVEGVYFQVF-shuangyunews_rss/) | 频道 | 16.1K | 将双语新闻内容按 RSS 实时推送到频道内，既能跟进时事又能顺带精读英文原句，一举两得。 |
-| [日本 共同网 朝日新闻 日经中文网](https://chanscout.com/telegram/01M1KR363NAF49F0NWD1GQ3ZJD-jp_rss/) | 频道 | 7.7K | 汇总日本三大主流媒体中文版 RSS 推送，方便一次性掌握日本科技制造、汇率政策与社会新闻。 |
+| [看新闻 学英语 双语新闻](https://chanscout.com/telegram/01M1KSE806T8GEH7WVEGVYFQVF-shuangyunews_rss/) | 频道 | 16.2K | 将双语新闻内容按 RSS 实时推送到频道内，既能跟进时事又能顺带精读英文原句，一举两得。 |
+| [日本 共同网 朝日新闻 日经中文网](https://chanscout.com/telegram/01M1KR363NAF49F0NWD1GQ3ZJD-jp_rss/) | 频道 | 7.6K | 汇总日本三大主流媒体中文版 RSS 推送，方便一次性掌握日本科技制造、汇率政策与社会新闻。 |
 
 [查看完整榜单 →](https://chanscout.com/topics/chinese-news-channels/)　·　[↑ 返回索引](#directory)
 
@@ -133,10 +133,10 @@
 | --- | :---: | ---: | --- |
 | [财经慢报](https://chanscout.com/telegram/01M5PMFZMDJZTJPTY54R07YXHZ-financial_express/) | 频道 | 37K | 简中圈规模领先的泛财经快讯频道，注重标注原始新闻来源与现场转录，风格相对中立客观。 |
 | [Time经济观察](https://chanscout.com/telegram/01M1MYCAH7RQGGPY81Y82BNREY-timehorizonx/) | 频道 | 21.3K | 围绕宏观经济、公共政策与金融市场展开的长线观察频道，远离噪杂的日内短线喊单情绪。 |
-| [智能講股⚡️7x24財經新聞快訊](https://chanscout.com/telegram/01M1KT6KN9XYEZDRM40FTTW424-StockIntelligenceNews/) | 频道 | 17.3K | 全天候高频抓取并推送各大平台即时中文财经快讯，配合主频道与讨论区使用，盘中消息响应迅速。 |
+| [智能講股⚡️7x24財經新聞快訊](https://chanscout.com/telegram/01M1KT6KN9XYEZDRM40FTTW424-StockIntelligenceNews/) | 频道 | 17.4K | 全天候高频抓取并推送各大平台即时中文财经快讯，配合主频道与讨论区使用，盘中消息响应迅速。 |
 | [经济信息联播](https://chanscout.com/telegram/01M1W4YKWGXT82RCT2PM22GMXP-eco_cn/) | 频道 | 12.1K | 定时汇总美股、A 股收市核心数据以及重点行业研报，适合用来替代零散的盘中刷屏。 |
-| [金十数据](https://chanscout.com/telegram/01M1KSVJBQ96S3NGDV26Z40N2M-jin10data/) | 频道 | 11.8K | 老牌财经数据平台的 Telegram 推送入口，在重要经济指标公布时反应速度极快。 |
-| [加美财经causmo<wbr>ney](https://chanscout.com/telegram/01M1MY2CQBWVSKAEFMC6QTQ021-causmoney/) | 频道 | 9.6K | 专注编译英文主流财经商业媒体深度分析的中文政经媒体号，文风严谨，很适合拓展全球市场视野。 |
+| [金十数据](https://chanscout.com/telegram/01M1KSVJBQ96S3NGDV26Z40N2M-jin10data/) | 频道 | 11.9K | 老牌财经数据平台的 Telegram 推送入口，在重要经济指标公布时反应速度极快。 |
+| [加美财经causmo<wbr>ney](https://chanscout.com/telegram/01M1MY2CQBWVSKAEFMC6QTQ021-causmoney/) | 频道 | 9.7K | 专注编译英文主流财经商业媒体深度分析的中文政经媒体号，文风严谨，很适合拓展全球市场视野。 |
 | [Gooaye 股癌](https://chanscout.com/telegram/01M1KT63A7VT3E93TRWZQHK0SF-gooaye/) | 频道 | 104.8K | 华语超高人气投资理财播客《股癌》官方频道，主要发布节目更新与官方防骗声明，本身内容逻辑清晰耐听。 |
 | [财联社VIP文章分享](https://chanscout.com/telegram/01M5PMP17D2WD6JW494S4X7SDF-clsvip/) | 频道 | 41.2K | 集中同步国内盘中资讯、行业研选和市场公告摘要，信息更新及时，便于快速扫览当日主线。 |
 | [股市宏观策略行业研报 A股票](https://chanscout.com/telegram/01M1KSW9WBP1MTWDC4C7V5PKKA-hgclhyyb/) | 频道 | 20.1K | 专注汇集国内外机构策略、行业深度研报及每日复盘纪要，频道明确提醒读者对媒体观点保持独立分析。 |
@@ -155,14 +155,14 @@
 | [Λ-Reading ♡](https://chanscout.com/telegram/01M1MYA8ZWZBWJ776GX1HRWJWT-goreading/) | 频道 | 14.8K | 长期稳定更新的阅读分享频道，除了书摘与新书推荐外，还会整理科技人文资讯与同步邮件通讯。 |
 | [大虾好书屋](https://chanscout.com/telegram/01M2PWES5PGB1AKCF7Q893AJRR-daxiabook/) | 频道 | 13.2K | 定位非常鲜明——主攻社科与严肃主题读物，并按主题整理书单导航，适合系统性地建立阅读书架。 |
 | [读舍 - 享受阅读时光](https://chanscout.com/telegram/01M5PNDY8HG1C150G6VXKB2SV3-shufm/) | 群组 | 8.2K | 关联《读舍FM》播客的读书群，群内鼓励分享书摘、讲座与读书会信息，氛围温和友善、门槛友好。 |
-| [搜书神器 读书动态](https://chanscout.com/telegram/01M1VTBDXDMEH6ZQXWD9YS3N8M-booklogsfw/) | 频道 | 56.6K | 汇总书友实时收藏、评分与热议书籍动态，就像阅读社区的“实时流行榜”，用来发现口碑新作很方便。 |
+| [搜书神器 读书动态](https://chanscout.com/telegram/01M1VTBDXDMEH6ZQXWD9YS3N8M-booklogsfw/) | 频道 | 56.8K | 汇总书友实时收藏、评分与热议书籍动态，就像阅读社区的“实时流行榜”，用来发现口碑新作很方便。 |
 | [Legado｜开源阅读｜频道](https://chanscout.com/telegram/01M1VCBQTQQHJQ5KCZ4DQD435N-legado_channels/) | 频道 | 93K | 国内知名开源阅读工具 Legado 的官方频道，集中发布 APK 更新、字体主题与使用指南，认准官方可避开魔改安装包。 |
 | [Notion 中文社区](https://chanscout.com/telegram/01M5PNDC9MH5MSFYTHCHTCYQGK-notionso/) | 群组 | 12.1K | 围绕 Notion 效率工作流与模板实践的中文老牌社区，鼓励带着具体场景提问而非无脑伸手，干货留存率高。 |
 | [Japane<wbr>se learni<wbr>ng 日本語 \| JLPT N5 \~N1](https://chanscout.com/telegram/01M5PM285G5JE3CWE2D30P3080-japaneselearningjlpt/) | 频道 | 11.1K | 围绕 JLPT 考试提供配套讲义、视频与随堂小测验，每日打开就能做几道真题保持语感。 |
 | [日语学习资源](https://chanscout.com/telegram/01M5PM218A7J0FHMR5XDVQ1AGM-learningjapaneseresource/) | 频道 | 8.5K | 中文环境友好的日语学习资源整理频道，规则严格过滤政治与低俗干扰，配套闲聊练习群。 |
 | [英语学习资源频道](https://chanscout.com/telegram/01M5PM1ZECED5ND1E3SKCFM2KP-english_tg1/) | 频道 | 5.7K | 主打简明易懂的英语学习素材与表达整理，不走枯燥刷题路线，还配有同伴交流群与投稿渠道。 |
-| [考公考研自习室](https://chanscout.com/telegram/01M1VXKEMCMBQN3445JXKQZJXC-wpzyk/) | 频道 | 31.5K | 按考试科目清晰打好标签的备考资料聚合频道，覆盖政治、数学、专业课与各行业招录考试。 |
-| [历史老照片](https://chanscout.com/telegram/01M1VVV3YFDYJ1ADH345QY2FVJ-lslzp/) | 频道 | 50.2K | 将各个年代的历史老照片配合简洁严谨的背景故事呈现出来，在信息喧嚣的频道流里显得很有质感。 |
+| [考公考研自习室](https://chanscout.com/telegram/01M1VXKEMCMBQN3445JXKQZJXC-wpzyk/) | 频道 | 31.6K | 按考试科目清晰打好标签的备考资料聚合频道，覆盖政治、数学、专业课与各行业招录考试。 |
+| [历史老照片](https://chanscout.com/telegram/01M1VVV3YFDYJ1ADH345QY2FVJ-lslzp/) | 频道 | 50.3K | 将各个年代的历史老照片配合简洁严谨的背景故事呈现出来，在信息喧嚣的频道流里显得很有质感。 |
 | [计算机类书籍](https://chanscout.com/telegram/01M2PSAPKW8TFB8T8ATGSFWZKM-bookusefor3/) | 频道 | 26.3K | 专注收集计算机专业化书单（涵盖知名系列教材与工程专著），并配套漫画、人文等姊妹目录频道。 |
 
 [查看完整榜单 →](https://chanscout.com/topics/learning-reading-channels/)　·　[↑ 返回索引](#directory)
@@ -172,7 +172,7 @@
 
 | 名称 | 类型 | 规模 | 编辑点评 |
 | --- | :---: | ---: | --- |
-| [远程工作者](https://chanscout.com/telegram/01M1VY4HFK47NNB8N8G1E5D6CY-remote_cn/) | 频道 | 26.2K | 老牌远程工作社区 remote-china.com 的官方频道，长期分享正规远程工作机会、异步协作方法与行业观察。 |
+| [远程工作者](https://chanscout.com/telegram/01M1VY4HFK47NNB8N8G1E5D6CY-remote_cn/) | 频道 | 26.3K | 老牌远程工作社区 remote-china.com 的官方频道，长期分享正规远程工作机会、异步协作方法与行业观察。 |
 | [abette<wbr>rpath 招聘求职](https://chanscout.com/telegram/01M1VWE5ZW13XBVDSA72D4M5X6-abetterpathxyz/) | 频道 | 32.6K | 结构做得非常用心的招聘聚合站：把只看招聘、只看求职和条件过滤 Bot 拆成独立通道，大幅降低信息噪音。 |
 | [海外技术招聘/远程/驻场](https://chanscout.com/telegram/01M1W7F8YXNJFF3QG4TKH02QAQ-HHJason123/) | 频道 | 9.3K | 聚焦技术研发方向的海外与远程机会发布频道，投递与沟通前仍建议顺带核对雇主公司官网背景。 |
 | [香港公務員資訊頻道 \| CSRADAR](https://chanscout.com/telegram/01M1VVPFNARAK1HV1SERRCGR45-csradar/) | 频道 | 37.9K | 由 CSRADAR 开发维护的自动化提醒频道，能做到新职位即时推送与截止日早八点提醒，非常贴心。 |
@@ -198,7 +198,7 @@
 | 名称 | 类型 | 规模 | 编辑点评 |
 | --- | :---: | ---: | --- |
 | [V2EX 交流群](https://chanscout.com/telegram/01M1XQNEHWAECTZDCCQB679A2Z-v2expro/) | 群组 | 18.7K | V2EX 站点的 Telegram 延伸，话题覆盖技术、创造、问答与生活。比站点即时，也比站点嘈杂。 |
-| [linux.do](https://chanscout.com/telegram/01M1VYQ6AA51D0HYC8QNGBX6TF-linuxdoit/) | 频道 | 24.6K | linux.do 社区的热帖同步频道。适合不想天天刷论坛、又不想错过技术讨论的人。 |
+| [linux.do](https://chanscout.com/telegram/01M1VYQ6AA51D0HYC8QNGBX6TF-linuxdoit/) | 频道 | 24.7K | linux.do 社区的热帖同步频道。适合不想天天刷论坛、又不想错过技术讨论的人。 |
 | [NodeSe<wbr>ek Group](https://chanscout.com/telegram/01M5PN41Y9N78F9N2GWC3TNR45-nodeseekg/) | 群组 | 23.4K | NodeSeek 官方群组。站点本身以主机、VPS 与自建服务为主，群里也多是这类话题。 |
 | [大虾的编程资源库/码农/程序员资源](https://chanscout.com/telegram/01M2PX4XSYKWR73XQP3676J64K-programmingsrchub/) | 频道 | 7.7K | 一个程序员的个人资源库，持续发编程相关的资料和工具。偶尔帮群友找书，每天限前三个。 |
 | [AI绘画｜AI视频 \| AI音乐](https://chanscout.com/telegram/01M1VWFCK0S4PZJTGAW4TTJHAN-ai_pintura/) | 频道 | 31.9K | 分享 AI 绘画、AI 视频与 AI 音乐相关的资源与技巧，也覆盖图像处理、视频处理方向的工具。适合想找现成素材和做法参考的人。 |
@@ -222,11 +222,11 @@
 | --- | :---: | ---: | --- |
 | [Manybot](https://chanscout.com/telegram/01M34Q314BC386640TW10W3M7X-manybot/) | 机器人 | 760.8K 月活 | 不写代码就能搭一个简单对话机器人，支持自定义命令和菜单。适合做入门级自动化。 |
 | [黑洞资源笔记](https://chanscout.com/telegram/01M1KTNV89GJ00QNKDNZ0KKPTV-piracy6/) | 频道 | 78.2K | 以资源整理和工具笔记为主，配一个同名讨论群。收藏型频道，翻历史记录比看即时推送更有用。 |
-| [极客分享](https://chanscout.com/telegram/01M1KV7H2FJ7VDN5B62CH1A50N-geekshare/) | 频道 | 66.2K | 网站、工具、APP 与开源项目的分享频道，偶尔也发点别的。更新量大，适合当发现新工具的第一站。 |
-| [飞鱼资源分享\|冲浪指南\|软件工具](https://chanscout.com/telegram/01M1VDEEM1DHV2ZR18KHA6GQFF-feiyu123/) | 频道 | 65.1K | 工具、软件、浏览器插件、开源项目与互联网资讯的杂食型分享频道。更新频繁，需要自己筛。 |
+| [极客分享](https://chanscout.com/telegram/01M1KV7H2FJ7VDN5B62CH1A50N-geekshare/) | 频道 | 66.3K | 网站、工具、APP 与开源项目的分享频道，偶尔也发点别的。更新量大，适合当发现新工具的第一站。 |
+| [飞鱼资源分享\|冲浪指南\|软件工具](https://chanscout.com/telegram/01M1VDEEM1DHV2ZR18KHA6GQFF-feiyu123/) | 频道 | 65.5K | 工具、软件、浏览器插件、开源项目与互联网资讯的杂食型分享频道。更新频繁，需要自己筛。 |
 | [Quiz Bot](https://chanscout.com/telegram/01M34Q3121ADGJMGB8KJFKEC09-quizbot/) | 机器人 | 1.6M 月活 | 官方出品的答题机器人，可以自建多选题、和好友对战。做社群活动时很好用。 |
 | [nmBot](https://chanscout.com/telegram/01M34Q317P2XS6T81PJJ4G436Q-nmnmfunbot/) | 机器人 | 833K 月活 | 带互动玩法的群组机器人，支持中文，发 /lang 可以切语言。适合活跃气氛，不适合严格管理。 |
-| [电子书/听书/期刊/课程资源](https://chanscout.com/telegram/01M1V8N28XDHP21VXZK89H613K-sharebooks4you/) | 频道 | 135.1K | 电子书、有声书、期刊与课程资源的汇总频道，按主题分目录。找书比找课好用。 |
+| [电子书/听书/期刊/课程资源](https://chanscout.com/telegram/01M1V8N28XDHP21VXZK89H613K-sharebooks4you/) | 频道 | 135K | 电子书、有声书、期刊与课程资源的汇总频道，按主题分目录。找书比找课好用。 |
 | [杂志｜考研｜考公｜互助群](https://chanscout.com/telegram/01M5PNDQERR71BNBA68WGCN2MG-waikan2023/) | 群组 | 7.8K | 期刊、考研与考公资料的互助群，以资料交换和信息互通为主。平时安静，找冷门资料时有用。 |
 
 ### 社区与生活
